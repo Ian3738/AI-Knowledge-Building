@@ -1,0 +1,696 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #6d6d6d; -webkit-text-stroke: #6d6d6d}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #0000ff; -webkit-text-stroke: #0000ff}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #6b0001; -webkit-text-stroke: #6b0001}
+    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #fb0007; -webkit-text-stroke: #fb0007}
+    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; -webkit-text-stroke: #000000}
+    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #4d5055; -webkit-text-stroke: #4d5055}
+    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #18702b; -webkit-text-stroke: #18702b}
+    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #093c94; -webkit-text-stroke: #093c94}
+    p.p9 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; -webkit-text-stroke: #000000; min-height: 16.0px}
+    p.p10 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #0e6e6d; -webkit-text-stroke: #0e6e6d}
+    span.s1 {font-kerning: none; background-color: #ecf1f7}
+    span.s2 {font-kerning: none; color: #fb0007; background-color: #ecf1f7; -webkit-text-stroke: 0px #fb0007}
+    span.s3 {font-kerning: none; color: #2a2a2a; background-color: #ecf1f7; -webkit-text-stroke: 0px #2a2a2a}
+    span.s4 {font-kerning: none; color: #6b0001; background-color: #ecf1f7; -webkit-text-stroke: 0px #6b0001}
+    span.s5 {font-kerning: none; color: #000000; background-color: #ecf1f7; -webkit-text-stroke: 0px #000000}
+    span.s6 {font-kerning: none; color: #0000ff; background-color: #ecf1f7; -webkit-text-stroke: 0px #0000ff}
+    span.s7 {font-kerning: none; color: #093c94; background-color: #ecf1f7; -webkit-text-stroke: 0px #093c94}
+    span.s8 {font-kerning: none; color: #137646; background-color: #ecf1f7; -webkit-text-stroke: 0px #137646}
+    span.s9 {font-kerning: none; color: #6f0ec3; background-color: #ecf1f7; -webkit-text-stroke: 0px #6f0ec3}
+    span.s10 {font-kerning: none}
+    span.s11 {font-kerning: none; color: #4d5055; background-color: #ecf1f7; -webkit-text-stroke: 0px #4d5055}
+    span.s12 {font-kerning: none; color: #0e6e6d; background-color: #ecf1f7; -webkit-text-stroke: 0px #0e6e6d}
+    span.s13 {font-kerning: none; color: #18702b; background-color: #ecf1f7; -webkit-text-stroke: 0px #18702b}
+    span.s14 {font-kerning: none; color: #a4450b; background-color: #ecf1f7; -webkit-text-stroke: 0px #a4450b}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE</span><span class="s2"> html</span><span class="s1">&gt;</span></p>
+<p class="p2"><span class="s3">&lt;</span><span class="s4">html</span><span class="s5"> </span><span class="s2">lang</span><span class="s3">=</span><span class="s1">"zh-Hant"</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s3">&lt;</span><span class="s1">head</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">meta</span><span class="s5"> </span><span class="s1">charset</span><span class="s3">=</span><span class="s6">"UTF-8"</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">meta</span><span class="s5"> </span><span class="s2">name</span><span class="s3">=</span><span class="s1">"viewport"</span><span class="s5"> </span><span class="s2">content</span><span class="s3">=</span><span class="s1">"width=device-width, initial-scale=1.0"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">title</span><span class="s3">&gt;</span><span class="s1">基於知識翻新原則之 AI 探究提示詞設計平台</span><span class="s3">&lt;/</span><span class="s4">title</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- 修正: 確保 tailwindcss 連結正確 --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">script</span><span class="s5"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://cdn.tailwindcss.com"</span><span class="s3">&gt;&lt;/</span><span class="s4">script</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">link</span><span class="s5"> </span><span class="s2">rel</span><span class="s3">=</span><span class="s1">"preconnect"</span><span class="s5"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"https://fonts.googleapis.com"</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">link</span><span class="s5"> </span><span class="s2">rel</span><span class="s3">=</span><span class="s1">"preconnect"</span><span class="s5"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"https://fonts.gstatic.com"</span><span class="s5"> </span><span class="s2">crossorigin</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- 修正: 確保 google fonts 連結正確 --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">link</span><span class="s5"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;family=Noto+Sans+TC:wght@400;500;700&amp;display=swap"</span><span class="s5"> </span><span class="s2">rel</span><span class="s3">=</span><span class="s1">"stylesheet"</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s1">style</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s4">body</span><span class="s1"> {</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s2">font-family:</span><span class="s5"> </span><span class="s1">'Roboto'</span><span class="s5">, </span><span class="s1">'Noto Sans TC'</span><span class="s5">, </span><span class="s7">sans-serif</span><span class="s5">;</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">/* 改用更溫暖的米色調背景，呼應 Pantone 2025 的舒適感 */</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s5"> </span><span class="s7">#FDFBF7</span><span class="s5">;<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s4">.fade-in</span><span class="s1"> {</span></p>
+<p class="p8"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s2">animation:</span><span class="s5"> </span><span class="s1">fadeIn</span><span class="s5"> </span><span class="s8">0.5s</span><span class="s5"> </span><span class="s1">ease-in-out</span><span class="s5">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">@keyframes</span><span class="s1"> </span><span class="s7">fadeIn</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">from</span><span class="s1"> { </span><span class="s2">opacity:</span><span class="s1"> </span><span class="s8">0</span><span class="s1">; </span><span class="s2">transform:</span><span class="s1"> </span><span class="s7">translateY(</span><span class="s8">-10px</span><span class="s7">)</span><span class="s1">; }</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">to</span><span class="s1"> { </span><span class="s2">opacity:</span><span class="s1"> </span><span class="s8">1</span><span class="s1">; </span><span class="s2">transform:</span><span class="s1"> </span><span class="s7">translateY(</span><span class="s8">0</span><span class="s7">)</span><span class="s1">; }</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s4">.snackbar</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">visibility:</span><span class="s1"> </span><span class="s7">hidden</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">opacity:</span><span class="s1"> </span><span class="s8">0</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">transform:</span><span class="s1"> </span><span class="s7">translateY(</span><span class="s8">100%</span><span class="s7">)</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">transition:</span><span class="s1"> </span><span class="s7">all</span><span class="s1"> </span><span class="s8">0.3s</span><span class="s1"> </span><span class="s7">ease-in-out</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">z-index:</span><span class="s1"> </span><span class="s8">1000</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.snackbar.show</span><span class="s5"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">visibility:</span><span class="s1"> </span><span class="s7">visible</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">opacity:</span><span class="s1"> </span><span class="s8">1</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">transform:</span><span class="s1"> </span><span class="s7">translateY(</span><span class="s8">0</span><span class="s7">)</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s4">.loader</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border:</span><span class="s1"> </span><span class="s8">2px</span><span class="s1"> </span><span class="s7">solid</span><span class="s1"> </span><span class="s7">rgba(</span><span class="s8">255</span><span class="s1">,</span><span class="s8">255</span><span class="s1">,</span><span class="s8">255</span><span class="s1">,</span><span class="s8">0.3</span><span class="s7">)</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border-top:</span><span class="s1"> </span><span class="s8">2px</span><span class="s1"> </span><span class="s7">solid</span><span class="s1"> </span><span class="s7">#fff</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border-radius:</span><span class="s1"> </span><span class="s8">50%</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">width:</span><span class="s1"> </span><span class="s8">16px</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">height:</span><span class="s1"> </span><span class="s8">16px</span><span class="s1">;</span></p>
+<p class="p8"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s2">animation:</span><span class="s5"> </span><span class="s1">spin</span><span class="s5"> </span><span class="s8">1s</span><span class="s5"> </span><span class="s1">linear</span><span class="s5"> </span><span class="s1">infinite</span><span class="s5">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">@keyframes</span><span class="s1"> </span><span class="s7">spin</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s8">0%</span><span class="s1"> { </span><span class="s2">transform:</span><span class="s1"> </span><span class="s7">rotate(</span><span class="s8">0deg</span><span class="s7">)</span><span class="s1">; }</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s8">100%</span><span class="s1"> { </span><span class="s2">transform:</span><span class="s1"> </span><span class="s7">rotate(</span><span class="s8">360deg</span><span class="s7">)</span><span class="s1">; }</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s4">.modal-overlay</span><span class="s1"> { </span><span class="s2">transition:</span><span class="s1"> </span><span class="s7">opacity</span><span class="s1"> </span><span class="s8">0.3s</span><span class="s1"> </span><span class="s7">ease</span><span class="s1">; }</span></p>
+<p class="p8"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s4">.modal-content</span><span class="s5"> { </span><span class="s2">transition:</span><span class="s5"> </span><span class="s1">transform</span><span class="s5"> </span><span class="s8">0.3s</span><span class="s5"> </span><span class="s1">ease</span><span class="s5">, </span><span class="s1">opacity</span><span class="s5"> </span><span class="s8">0.3s</span><span class="s5"> </span><span class="s1">ease</span><span class="s5">; }</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">/* ===== Pantone 2025 配色方案 ===== */</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">/* 1. 主色: Mocha Mousse (摩卡慕斯) #A47864 - 用於主要行動 (生成) */</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.btn-pantone-mocha</span><span class="s5"> {<span class="Apple-converted-space"> </span></span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s5"> </span><span class="s7">#A47864</span><span class="s5">;<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">color:</span><span class="s1"> </span><span class="s7">#FFFFFF</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.btn-pantone-mocha:hover</span><span class="s5"> {<span class="Apple-converted-space"> </span></span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s5"> </span><span class="s7">#8C6654</span><span class="s5">;<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">/* 2. 輔助色: Warm Caramel/Latte (暖焦糖/拿鐵) #D9A05B - 用於資料庫 (閱讀) */</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.btn-pantone-latte</span><span class="s5"> {<span class="Apple-converted-space"> </span></span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s5"> </span><span class="s7">#D9A05B</span><span class="s5">;<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">color:</span><span class="s1"> </span><span class="s7">#FFFFFF</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.btn-pantone-latte:hover</span><span class="s5"> {<span class="Apple-converted-space"> </span></span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s5"> </span><span class="s7">#C28D4D</span><span class="s5">;<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">/* 3. 輔助色: Shaded Willow (柳樹綠) #9A9E87 - 用於提交 (確認) - 帶有大地感的綠色 */</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.btn-pantone-willow</span><span class="s5"> {<span class="Apple-converted-space"> </span></span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s5"> </span><span class="s7">#8F9E8B</span><span class="s5">;<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">color:</span><span class="s1"> </span><span class="s7">#FFFFFF</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.btn-pantone-willow:hover</span><span class="s5"> {<span class="Apple-converted-space"> </span></span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s5"> </span><span class="s7">#7A8976</span><span class="s5">;<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">/* 4. 中性色: Warm Taupe (暖灰褐) #D6CFC7 - 用於清除/取消 */</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.btn-pantone-taupe</span><span class="s5"> {<span class="Apple-converted-space"> </span></span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s5"> </span><span class="s7">#E6E2DD</span><span class="s5">;<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">color:</span><span class="s1"> </span><span class="s7">#5D544F</span><span class="s1">;<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.btn-pantone-taupe:hover</span><span class="s5"> {<span class="Apple-converted-space"> </span></span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s5"> </span><span class="s7">#D1CDC8</span><span class="s5">;<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">/* 輸入框聚焦顏色調整為 Mocha 色系 */</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.focus-mocha:focus</span><span class="s5"> {</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">--tw-ring-color:</span><span class="s5"> </span><span class="s7">#A47864</span><span class="s5">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border-color:</span><span class="s1"> </span><span class="s7">#A47864</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">button:disabled</span><span class="s5"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">opacity:</span><span class="s1"> </span><span class="s8">0.6</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">cursor:</span><span class="s1"> </span><span class="s7">not-allowed</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s4">select</span><span class="s1">[</span><span class="s7">multiple</span><span class="s1">] {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border-radius:</span><span class="s1"> </span><span class="s8">0.5rem</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border:</span><span class="s1"> </span><span class="s8">1px</span><span class="s1"> </span><span class="s7">solid</span><span class="s1"> </span><span class="s7">#D1D5DB</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">padding:</span><span class="s1"> </span><span class="s8">0.75rem</span><span class="s1">;</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">transition-duration:</span><span class="s5"> </span><span class="s8">200ms</span><span class="s5">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s4">select</span><span class="s1">[</span><span class="s7">multiple</span><span class="s1">]</span><span class="s4">:focus</span><span class="s1"> {</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s2">--tw-ring-color:</span><span class="s5"> </span><span class="s7">#A47864</span><span class="s5">; </span><span class="s1">/* Mocha focus */</span></p>
+<p class="p8"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s2">--tw-ring-offset-shadow:</span><span class="s5"> </span><span class="s1">var(--tw-ring-inset)</span><span class="s5"> </span><span class="s8">0</span><span class="s5"> </span><span class="s8">0</span><span class="s5"> </span><span class="s8">0</span><span class="s5"> </span><span class="s1">var(--tw-ring-offset-width)</span><span class="s5"> </span><span class="s1">var(--tw-ring-offset-color)</span><span class="s5">;</span></p>
+<p class="p8"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s2">--tw-ring-shadow:</span><span class="s5"> </span><span class="s1">var(--tw-ring-inset)</span><span class="s5"> </span><span class="s8">0</span><span class="s5"> </span><span class="s8">0</span><span class="s5"> </span><span class="s8">0</span><span class="s5"> </span><span class="s1">calc(</span><span class="s8">2px</span><span class="s5"> + </span><span class="s1">var(--tw-ring-offset-width))</span><span class="s5"> </span><span class="s1">var(--tw-ring-color)</span><span class="s5">;</span></p>
+<p class="p8"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s2">box-shadow:</span><span class="s5"> </span><span class="s1">var(--tw-ring-offset-shadow)</span><span class="s5">, </span><span class="s1">var(--tw-ring-shadow)</span><span class="s5">, </span><span class="s1">var(--tw-shadow</span><span class="s5">, </span><span class="s8">0</span><span class="s5"> </span><span class="s8">0</span><span class="s5"> </span><span class="s1">#0000)</span><span class="s5">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border-color:</span><span class="s1"> </span><span class="s7">#A47864</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">style</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s3">&lt;/</span><span class="s1">head</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s3">&lt;</span><span class="s4">body</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"bg-[#FDFBF7] flex items-center justify-center min-h-screen p-4"</span><span class="s3">&gt;</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Card Background updated to be slightly warmer off-white if needed, but white stands out best on the warm bg --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-full max-w-4xl mx-auto bg-white rounded-xl shadow-xl p-6 md:p-8 space-y-8 fade-in text-gray-800 border-t-4"</span><span class="s5"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"border-color: #A47864;"</span><span class="s3">&gt;</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">&lt;!-- Header --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-center"</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">h1</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-3xl md:text-4xl font-bold"</span><span class="s5"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"color: #5D544F;"</span><span class="s3">&gt;</span><span class="s5">基於知識翻新原則之 AI 探究提示詞設計平台</span><span class="s3">&lt;/</span><span class="s4">h1</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"mt-2 text-[#8C8580]"</span><span class="s3">&gt;</span><span class="s1">輸入您的教學設計需求，AI 將與您一同共創一個專業的提示詞，用於產生符合知識翻新原則的探究課程提問。</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">&lt;!-- Input Sections --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-6"</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">&lt;!-- Column 1 --&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"space-y-6"</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s1">&lt;!-- P: Persona --&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">label</span><span class="s5"> </span><span class="s2">for</span><span class="s3">=</span><span class="s1">"persona"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"block text-sm font-medium mb-1"</span><span class="s5"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"color: #5D544F;"</span><span class="s3">&gt;</span><span class="s5">角色設定</span><span class="s3">&lt;/</span><span class="s4">label</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">textarea</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"persona"</span><span class="s5"> </span><span class="s2">rows</span><span class="s3">=</span><span class="s1">"3"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"focus-mocha w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-opacity-50 transition duration-200"</span><span class="s5"> </span><span class="s2">placeholder</span><span class="s3">=</span><span class="s1">"例如：你是一位熟悉素養導向課程、具備探究式教學經驗的國中數學科教師…"</span><span class="s3">&gt;&lt;/</span><span class="s4">textarea</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s11">&lt;!-- A: Act --&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">label</span><span class="s5"> </span><span class="s2">for</span><span class="s3">=</span><span class="s1">"act"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"block text-sm font-medium mb-1"</span><span class="s5"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"color: #5D544F;"</span><span class="s3">&gt;</span><span class="s5">教學行動目標</span><span class="s3">&lt;/</span><span class="s4">label</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">textarea</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"act"</span><span class="s5"> </span><span class="s2">rows</span><span class="s3">=</span><span class="s1">"3"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"focus-mocha w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-opacity-50 transition duration-200"</span><span class="s5"> </span><span class="s2">placeholder</span><span class="s3">=</span><span class="s1">"例如：請設計一組能引導學生理解「直線方程式及圖形關係」的探究式提問任務…"</span><span class="s3">&gt;&lt;/</span><span class="s4">textarea</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s1">&lt;!-- R: Recipient --&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">label</span><span class="s5"> </span><span class="s2">for</span><span class="s3">=</span><span class="s1">"recipient"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"block text-sm font-medium mb-1"</span><span class="s5"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"color: #5D544F;"</span><span class="s3">&gt;</span><span class="s5">學習者特性描述</span><span class="s3">&lt;/</span><span class="s4">label</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">textarea</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"recipient"</span><span class="s5"> </span><span class="s2">rows</span><span class="s3">=</span><span class="s1">"3"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"focus-mocha w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-opacity-50 transition duration-200"</span><span class="s5"> </span><span class="s2">placeholder</span><span class="s3">=</span><span class="s1">"例如：本次教學的對象為國中七年級學生，剛接觸變數與代數思維，具備基本四則運算能力，但抽象概念理解仍需具體情境支持…"</span><span class="s3">&gt;&lt;/</span><span class="s4">textarea</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">&lt;!-- Column 2 --&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"space-y-6"</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s1">&lt;!-- T: Theme --&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">label</span><span class="s5"> </span><span class="s2">for</span><span class="s3">=</span><span class="s1">"theme"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"block text-sm font-medium mb-1"</span><span class="s5"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"color: #5D544F;"</span><span class="s3">&gt;</span><span class="s5">教學主題範疇</span><span class="s3">&lt;/</span><span class="s4">label</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">textarea</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"theme"</span><span class="s5"> </span><span class="s2">rows</span><span class="s3">=</span><span class="s1">"3"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"focus-mocha w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-opacity-50 transition duration-200"</span><span class="s5"> </span><span class="s2">placeholder</span><span class="s3">=</span><span class="s1">"例如：主題需涵蓋直線方程式的圖形特性、線性關係的判斷，以及其在真實生活中的應用…"</span><span class="s3">&gt;&lt;/</span><span class="s4">textarea</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s1">&lt;!-- S: Structure --&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">label</span><span class="s5"> </span><span class="s2">for</span><span class="s3">=</span><span class="s1">"structure"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"block text-sm font-medium mb-1"</span><span class="s5"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"color: #5D544F;"</span><span class="s3">&gt;</span><span class="s5">任務設計框架</span><span class="s3">&lt;/</span><span class="s4">label</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">textarea</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"structure"</span><span class="s5"> </span><span class="s2">rows</span><span class="s3">=</span><span class="s1">"3"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"focus-mocha w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-opacity-50 transition duration-200"</span><span class="s5"> </span><span class="s2">placeholder</span><span class="s3">=</span><span class="s1">"（選填）若需以生活情境文本、資料表格、動態幾何軟體輸出、圖像推論或多步驟任務呈現，請於此說明…"</span><span class="s3">&gt;&lt;/</span><span class="s4">textarea</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s1">&lt;!-- KB Principles --&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">label</span><span class="s5"> </span><span class="s2">for</span><span class="s3">=</span><span class="s1">"kbPrinciples"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"block text-sm font-medium mb-1"</span><span class="s5"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"color: #5D544F;"</span><span class="s3">&gt;</span><span class="s5">核心KB原則 (可複選)</span><span class="s3">&lt;/</span><span class="s4">label</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">select</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"kbPrinciples"</span><span class="s5"> </span><span class="s2">multiple</span><span class="s5"> </span><span class="s2">size</span><span class="s3">=</span><span class="s1">"13"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-full text-gray-700"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s6">"all"</span><span class="s1"> </span><span class="s2">selected</span><span class="s3">&gt;</span><span class="s1">綜合所有原則</span><span class="s3">&lt;/</span><span class="s4">option</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s6">"real_ideas"</span><span class="s3">&gt;</span><span class="s1">1. 從真實問題中瞭解真正的想法</span><span class="s3">&lt;/</span><span class="s4">option</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s6">"improvable"</span><span class="s3">&gt;</span><span class="s1">2. 不斷精進的想法</span><span class="s3">&lt;/</span><span class="s4">option</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s6">"diversity"</span><span class="s3">&gt;</span><span class="s1">3. 想法的多樣性</span><span class="s3">&lt;/</span><span class="s4">option</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s6">"rise_above"</span><span class="s3">&gt;</span><span class="s1">4. 統整有助於想法昇華</span><span class="s3">&lt;/</span><span class="s4">option</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s6">"community"</span><span class="s3">&gt;</span><span class="s1">5. 知識為社群共創並負有共同責任</span><span class="s3">&lt;/</span><span class="s4">option</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s6">"democratizing"</span><span class="s3">&gt;</span><span class="s1">6. 知識創造為平等參與</span><span class="s3">&lt;/</span><span class="s4">option</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s6">"discourse"</span><span class="s3">&gt;</span><span class="s1">7. 知識翻新注重對話</span><span class="s3">&lt;/</span><span class="s4">option</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s6">"epistemic_agency"</span><span class="s3">&gt;</span><span class="s1">8. 認知能動性/知識的自主追求者</span><span class="s3">&lt;/</span><span class="s4">option</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s6">"assessment"</span><span class="s3">&gt;</span><span class="s1">9. 內嵌的,即時的,變革性的評量</span><span class="s3">&lt;/</span><span class="s4">option</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s6">"symmetric"</span><span class="s3">&gt;</span><span class="s1">10. 互享共榮的知識翻新過程</span><span class="s3">&lt;/</span><span class="s4">option</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s6">"pervasive"</span><span class="s3">&gt;</span><span class="s1">11. 無所不在的知識翻新</span><span class="s3">&lt;/</span><span class="s4">option</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s6">"authoritative"</span><span class="s3">&gt;</span><span class="s1">12. 建構性地運用權威資料</span><span class="s3">&lt;/</span><span class="s4">option</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s4">select</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">&lt;!-- Action Buttons (Icons Removed, Pantone 2025 Colors Applied) --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex flex-wrap items-center justify-center gap-3 pt-4"</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">             </span></span><span class="s1">&lt;!-- Generate: Mocha Mousse --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">             </span></span><span class="s3">&lt;</span><span class="s4">button</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"aiGenerateBtn"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-full sm:w-auto btn-pantone-mocha font-bold uppercase text-sm py-3 px-8 rounded-md shadow-md hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">span</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"btn-text"</span><span class="s3">&gt;</span><span class="s1">生成提示詞</span><span class="s3">&lt;/</span><span class="s4">span</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"loader hidden"</span><span class="s3">&gt;&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s4">button</span><span class="s3">&gt;</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">&lt;!-- Database: Warm Caramel/Latte --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">a</span><span class="s5"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"https://docs.google.com/spreadsheets/d/1eg87_ekobnIRh-ygOlsiSUJj9uiKzo576Z4f1GJPFF0/edit?usp=sharing"</span><span class="s5"> </span><span class="s2">target</span><span class="s3">=</span><span class="s1">"_blank"</span><span class="s5"> </span><span class="s2">rel</span><span class="s3">=</span><span class="s1">"noopener noreferrer"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-full sm:w-auto btn-pantone-latte font-bold uppercase text-sm py-3 px-8 rounded-md shadow-md hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">span</span><span class="s3">&gt;</span><span class="s1">知識翻新提示詞資料庫</span><span class="s3">&lt;/</span><span class="s4">span</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s4">a</span><span class="s3">&gt;</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">&lt;!-- Submit: Shaded Willow Green --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">button</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"submitBtn"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-full sm:w-auto btn-pantone-willow font-bold uppercase text-sm py-3 px-8 rounded-md shadow-md hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">span</span><span class="s3">&gt;</span><span class="s1">傳送提示詞</span><span class="s3">&lt;/</span><span class="s4">span</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s4">button</span><span class="s3">&gt;</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">&lt;!-- Clear: Warm Taupe --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">button</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"clearBtn"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-full sm:w-auto btn-pantone-taupe font-bold uppercase text-sm py-3 px-8 rounded-md shadow-md hover:shadow-lg transition-all duration-300"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>重設欄位</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s4">button</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">&lt;!-- Output Section --&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"pt-4"</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">label</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"outputLabel"</span><span class="s5"> </span><span class="s2">for</span><span class="s3">=</span><span class="s1">"output"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"block text-sm font-medium mb-1"</span><span class="s5"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"color: #5D544F;"</span><span class="s3">&gt;</span><span class="s5">生成提示詞</span><span class="s3">&lt;/</span><span class="s4">label</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"relative"</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">textarea</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"output"</span><span class="s5"> </span><span class="s2">rows</span><span class="s3">=</span><span class="s1">"15"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"focus-mocha w-full bg-gray-50 border border-gray-300 rounded-lg p-4 focus:ring-2 focus:ring-opacity-50 transition duration-200"</span><span class="s5"> </span><span class="s2">readonly</span><span class="s5"> </span><span class="s2">placeholder</span><span class="s3">=</span><span class="s1">"點擊「生成提示詞」按鈕後，本平台將依據您的輸入條件與所選知識翻新原則，產出一份具結構化與教學意圖明確的提示詞，以供後續複製到AI系統中"</span><span class="s3">&gt;&lt;/</span><span class="s4">textarea</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">button</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"copyBtn"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"absolute top-2.5 right-2.5 text-gray-400 hover:text-[#A47864] p-2 rounded-full hover:bg-[#FDFBF7] transition duration-200"</span><span class="s5"> </span><span class="s2">title</span><span class="s3">=</span><span class="s1">"複製提示詞"</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">svg</span><span class="s5"> </span><span class="s2">xmlns</span><span class="s3">=</span><span class="s1">"http://www.w3.org/2000/svg"</span><span class="s5"> </span><span class="s2">width</span><span class="s3">=</span><span class="s1">"20"</span><span class="s5"> </span><span class="s2">height</span><span class="s3">=</span><span class="s1">"20"</span><span class="s5"> </span><span class="s2">viewBox</span><span class="s3">=</span><span class="s1">"0 0 24 24"</span><span class="s5"> </span><span class="s2">fill</span><span class="s3">=</span><span class="s1">"none"</span><span class="s5"> </span><span class="s2">stroke</span><span class="s3">=</span><span class="s1">"currentColor"</span><span class="s5"> </span><span class="s2">stroke-width</span><span class="s3">=</span><span class="s1">"2"</span><span class="s5"> </span><span class="s2">stroke-linecap</span><span class="s3">=</span><span class="s1">"round"</span><span class="s5"> </span><span class="s2">stroke-linejoin</span><span class="s3">=</span><span class="s1">"round"</span><span class="s3">&gt;&lt;</span><span class="s4">rect</span><span class="s5"> </span><span class="s2">x</span><span class="s3">=</span><span class="s1">"9"</span><span class="s5"> </span><span class="s2">y</span><span class="s3">=</span><span class="s1">"9"</span><span class="s5"> </span><span class="s2">width</span><span class="s3">=</span><span class="s1">"13"</span><span class="s5"> </span><span class="s2">height</span><span class="s3">=</span><span class="s1">"13"</span><span class="s5"> </span><span class="s2">rx</span><span class="s3">=</span><span class="s1">"2"</span><span class="s5"> </span><span class="s2">ry</span><span class="s3">=</span><span class="s1">"2"</span><span class="s3">&gt;&lt;/</span><span class="s4">rect</span><span class="s3">&gt;&lt;</span><span class="s4">path</span><span class="s5"> </span><span class="s2">d</span><span class="s3">=</span><span class="s1">"M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"</span><span class="s3">&gt;&lt;/</span><span class="s4">path</span><span class="s3">&gt;&lt;/</span><span class="s4">svg</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s4">button</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Snackbar Notification --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"snackbar"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"snackbar fixed bottom-5 left-1/2 -translate-x-1/2 bg-[#5D544F] text-white py-3 px-5 rounded-md shadow-lg text-sm"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>訊息</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Name Input Modal --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"nameModal"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"fixed inset-0 bg-[#2C2420] bg-opacity-60 flex items-center justify-center p-4 modal-overlay opacity-0 pointer-events-none z-50"</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"bg-white rounded-lg shadow-xl p-8 w-full max-w-md modal-content transform scale-95 opacity-0"</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">h2</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-2xl font-bold mb-4"</span><span class="s5"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"color: #A47864;"</span><span class="s3">&gt;</span><span class="s5">提交回饋</span><span class="s3">&lt;/</span><span class="s4">h2</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"text-gray-600 mb-6"</span><span class="s3">&gt;</span><span class="s1">請輸入您的姓名或暱稱,這將與您的提示詞一同被記錄。</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">label</span><span class="s5"> </span><span class="s2">for</span><span class="s3">=</span><span class="s1">"nameInput"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"block text-sm font-medium text-gray-700 mb-2"</span><span class="s3">&gt;</span><span class="s5">姓名/暱稱</span><span class="s3">&lt;/</span><span class="s4">label</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">input</span><span class="s5"> </span><span class="s2">type</span><span class="s3">=</span><span class="s1">"text"</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"nameInput"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"focus-mocha w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-opacity-50 transition duration-200 text-gray-800"</span><span class="s5"> </span><span class="s2">placeholder</span><span class="s3">=</span><span class="s1">"請在此輸入..."</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex justify-end gap-3 mt-8"</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">button</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"cancelSubmitBtn"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"btn-pantone-taupe font-bold uppercase text-sm py-2 px-5 rounded-md transition-all duration-300"</span><span class="s3">&gt;</span><span class="s5">取消</span><span class="s3">&lt;/</span><span class="s4">button</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">button</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"confirmSubmitBtn"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"btn-pantone-willow font-bold uppercase text-sm py-2 px-5 rounded-md shadow-md hover:shadow-lg transition-all duration-300 flex items-center gap-2"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">span</span><span class="s1"> </span><span class="s2">id</span><span class="s3">=</span><span class="s6">"confirmBtnText"</span><span class="s3">&gt;</span><span class="s1">確認提交</span><span class="s3">&lt;/</span><span class="s4">span</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"submitLoader"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"loader hidden"</span><span class="s3">&gt;&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s4">button</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- 隱藏的 IFrame, 用於表單提交 --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">iframe</span><span class="s5"> </span><span class="s2">name</span><span class="s3">=</span><span class="s1">"submitFrame"</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"submitFrame"</span><span class="s5"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"display: none;"</span><span class="s3">&gt;&lt;/</span><span class="s4">iframe</span><span class="s3">&gt;</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s1">script</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// ===== 全域變數 =====</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// 修正: 移除了錯誤的 Markdown 連結,確保 SCRIPT_URL 是一個乾淨的字串</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s5"> </span><span class="s12">SCRIPT_URL</span><span class="s5"> = </span><span class="s1">'https://script.google.com/macros/s/AKfycbxJK6wqD6c_p5vtIYL3jLYm5Xj2_smBJKldw7FpS6wl8QAOHkDhPpIt2YpHxvEunTCR/exec'</span><span class="s5">;</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// 修正: API Key 應為空字串,環境會自動提供</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> </span><span class="s12">GEMINI_API_KEY</span><span class="s1"> = </span><span class="s13">''</span><span class="s1">;<span class="Apple-converted-space"> </span></span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// KB 原則詳細說明對照表</span></p>
+<p class="p10"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s5"> </span><span class="s1">KB_PRINCIPLES_MAP</span><span class="s5"> = {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s13">'real_ideas'</span><span class="s1">: {</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>name: </span><span class="s1">'從真實問題中瞭解真正的想法 (Real Ideas, Authentic Problems)'</span><span class="s5">,</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>description: </span><span class="s1">'學習應從學生真實關心的問題出發,讓想法在真實情境中發展和深化。'</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s13">'improvable'</span><span class="s1">: {</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>name: </span><span class="s1">'不斷精進的想法 (Improvable Ideas)'</span><span class="s5">,</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>description: </span><span class="s1">'所有想法都可以持續改進,鼓勵學生不斷反思和優化自己的理解。'</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s13">'diversity'</span><span class="s1">: {</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>name: </span><span class="s1">'想法的多樣性 (Idea Diversity)'</span><span class="s5">,</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>description: </span><span class="s1">'重視多元觀點,鼓勵學生從不同角度思考問題,豐富集體知識。'</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s13">'rise_above'</span><span class="s1">: {</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>name: </span><span class="s1">'統整有助於想法昇華 (Rise Above)'</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>description: </span><span class="s13">'透過統整和綜合,將零散想法提升到更高層次的理解。'</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s13">'community'</span><span class="s1">: {</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>name: </span><span class="s1">'知識為社群共創並負有共同責任 (Community Knowledge, Collective Responsibility)'</span><span class="s5">,</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>description: </span><span class="s1">'知識是集體創造的成果,每位成員對社群知識的發展負有責任。'</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s13">'democratizing'</span><span class="s1">: {</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>name: </span><span class="s1">'知識創造為平等參與 (Democratizing Knowledge)'</span><span class="s5">,</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>description: </span><span class="s1">'所有學生都有平等機會參與知識創造,每個聲音都值得被聽見。'</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s13">'discourse'</span><span class="s1">: {</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>name: </span><span class="s1">'知識翻新注重對話 (Knowledge Building Discourse)'</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>description: </span><span class="s13">'透過對話和討論來建構知識,重視論證和協商的過程。'</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">'epistemic_agency'</span><span class="s5">: {</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>name: </span><span class="s1">'認知能動性/知識的自主追求者 (Epistemic Agency)'</span><span class="s5">,</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>description: </span><span class="s1">'學生作為知識的主動建構者,能自主設定學習目標和探究方向。'</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s13">'assessment'</span><span class="s1">: {</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>name: </span><span class="s1">'內嵌的,即時的,變革性的評量 (Embedded, Concurrent, and Transformative Assessment)'</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>description: </span><span class="s13">'評量融入學習過程中,即時反饋並促進學習轉化。'</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s13">'symmetric'</span><span class="s1">: {</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>name: </span><span class="s1">'互享共榮的知識翻新過程 (Symmetric Knowledge Advancement)'</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>description: </span><span class="s13">'學生和教師共同參與知識建構,雙方都在過程中成長。'</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s13">'pervasive'</span><span class="s1">: {</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>name: </span><span class="s1">'無所不在的知識翻新 (Pervasive Knowledge Building)'</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>description: </span><span class="s13">'知識建構不限於特定時空,可以在任何情境中發生。'</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s13">'authoritative'</span><span class="s1">: {</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>name: </span><span class="s1">'建構性地運用權威資料 (Constructive Uses of Authoritative Sources)'</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>description: </span><span class="s13">'批判性地使用專家資源,將其整合到自己的理解中。'</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// ===== DOM 元素 =====</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> personaInput = document.getElementById(</span><span class="s13">'persona'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> actInput = document.getElementById(</span><span class="s13">'act'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> recipientInput = document.getElementById(</span><span class="s13">'recipient'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> themeInput = document.getElementById(</span><span class="s13">'theme'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> structureInput = document.getElementById(</span><span class="s13">'structure'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> kbPrinciplesSelect = document.getElementById(</span><span class="s13">'kbPrinciples'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> outputTextarea = document.getElementById(</span><span class="s13">'output'</span><span class="s1">);</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> aiGenerateBtn = document.getElementById(</span><span class="s13">'aiGenerateBtn'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> copyBtn = document.getElementById(</span><span class="s13">'copyBtn'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> clearBtn = document.getElementById(</span><span class="s13">'clearBtn'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> submitBtn = document.getElementById(</span><span class="s13">'submitBtn'</span><span class="s1">);</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> snackbar = document.getElementById(</span><span class="s13">'snackbar'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> outputLabel = document.getElementById(</span><span class="s13">'outputLabel'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> nameModal = document.getElementById(</span><span class="s13">'nameModal'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> modalContent = nameModal.querySelector(</span><span class="s13">'.modal-content'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> nameInput = document.getElementById(</span><span class="s13">'nameInput'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> confirmSubmitBtn = document.getElementById(</span><span class="s13">'confirmSubmitBtn'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> cancelSubmitBtn = document.getElementById(</span><span class="s13">'cancelSubmitBtn'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> confirmBtnText = document.getElementById(</span><span class="s13">'confirmBtnText'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> submitLoader = document.getElementById(</span><span class="s13">'submitLoader'</span><span class="s1">);</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">const</span><span class="s1"> submitFrame = document.getElementById(</span><span class="s13">'submitFrame'</span><span class="s1">);</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// ===== 核心功能: AI 優化提示詞 =====</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">async</span><span class="s1"> </span><span class="s9">function</span><span class="s1"> generatePromptWithAI() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s11">// 1. 收集所有輸入</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">const</span><span class="s1"> inputs = {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>persona: personaInput.value.trim(),</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>act: actInput.value.trim(),</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recipient: recipientInput.value.trim(),</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>theme: themeInput.value.trim(),</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>structure: structureInput.value.trim(),</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>principles: getSelectedPrinciples()</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s11">// 2. 驗證必填欄位</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">if</span><span class="s1"> (!inputs.persona || !inputs.act || !inputs.recipient || !inputs.theme) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>showCustomAlert(</span><span class="s13">"請至少填寫 P, A, R, T 四個欄位!"</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s9">return</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">// 修正: 移除了錯誤的 API Key 檢查</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>setAILoading(</span><span class="s9">true</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>outputTextarea.value = </span><span class="s13">"AI 正在知識翻新中，請耐心等候..."</span><span class="s1">;</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">try</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s11">// 4. 建構 KB 原則說明</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s9">const</span><span class="s1"> principlesText = (inputs.principles.length === </span><span class="s14">0</span><span class="s1"> || inputs.principles.includes(</span><span class="s13">"all"</span><span class="s1">))</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                    </span>? </span><span class="s1">"綜合應用 Scardamalia &amp; Bereiter 的 12 項知識翻新原則。"</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>: </span><span class="s13">`請特別專注於以下知識翻新(KB)原則：</span><span class="s1">${inputs.principles.map(p =&gt; </span><span class="s12">KB_PRINCIPLES_MAP</span><span class="s1">[p]?.name || p).join(</span><span class="s13">'、'</span><span class="s1">)}</span><span class="s13">。`</span><span class="s1">;</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                                </span></span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s1">// 5. 建構系統指令 (Meta-Prompt) - 修正為產出「純文字段落」</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s9">const</span><span class="s5"> systemInstruction = </span><span class="s1">`你是一位專精於提示詞工程(Prompt Engineering)與知識翻新(Knowledge Building)理論的教育科技專家。</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p7"><span class="s1">你的任務是根據使用者提供的資訊，產生一個完整、專業的「給其他 AI 的提示詞」，這個提示詞將被用來指導另一個 AI 系統產生符合知識翻新原則的探究提問。重要提醒：你不是直接產生探究提問，而是產生「產生探究提問的提示詞」。</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p7"><span class="s1">**產出格式要求 (絕對嚴格):**</span></p>
+<p class="p7"><span class="s1">1.<span class="Apple-converted-space">  </span>**純文字段落:** 最終產出的提示詞**必須**是一個「單一、連續、通順的純文字段落」。</span></p>
+<p class="p7"><span class="s1">2.<span class="Apple-converted-space">  </span>**禁止 Markdown:** **絕對不要**使用任何 Markdown 語法，例如「##」標題符號、「*」或「-」項目符號、「1.」編號清單。</span></p>
+<p class="p7"><span class="s1">3.<span class="Apple-converted-space">  </span>**串連內容:** 你必須將所有的結構要求(角色設定、教學行動目標、知識翻新原則、任務呈現結構等)全部融合並「串連」成一個流暢的段落。</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p7"><span class="s1">**提示詞內容應包含:**</span></p>
+<p class="p7"><span class="s1">* **角色設定**</span></p>
+<p class="p7"><span class="s1">* **教學行動目標**</span></p>
+<p class="p7"><span class="s1">* **學習者特性描述**</span></p>
+<p class="p7"><span class="s1">* **教學主題範疇**</span></p>
+<p class="p7"><span class="s1">* **知識翻新原則應用:** (說明要應用哪些原則，以及如何在提問中體現)</span></p>
+<p class="p7"><span class="s1">* **任務設計框架:** (要求 AI 產出核心問題、導入、發展、統整四階段提問)</span></p>
+<p class="p7"><span class="s1">* **額外要求:** (例如：語言風格、情境連結等)</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p7"><span class="s1">**範例輸出 (格式參考):**</span></p>
+<p class="p7"><span class="s1">"你是一位專精於...的教師，你的任務是...。請你依據...主題，為...對象設計一套探究提問。在設計時，請務必融合...知識翻新原則，這代表...。你的提問應包含四個階段：首先，一個能總領全局的核心問題；接著，2-3個導入提問...；然後，3-5個發展提問...；最後，2-3個統整提問...。所有提問都必須...。請以專業的...格式輸出。"</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p7"><span class="s1">請使用繁體中文。`</span><span class="s5">;</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s11">// 6. 建構使用者提示詞</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s9">const</span><span class="s5"> userPrompt = </span><span class="s1">`請根據以下資訊，產生一段單一、連續且通順的純文字提示詞，這段提示詞將提供給另一個 AI 作為指令，用於引導它產生符合知識翻新原則的探究提問。請務必將所有資訊整合成一個段落，不得分段，不得使用任何 Markdown 語法、項目符號、編號、列表或分隔線。</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s13">角色設定：</span><span class="s1">${inputs.persona}</span></p>
+<p class="p5"><span class="s13">教學行動目標：</span><span class="s1">${inputs.act}</span></p>
+<p class="p5"><span class="s13">學習者特性描述：</span><span class="s1">${inputs.recipient}</span></p>
+<p class="p5"><span class="s13">教學主題範疇：</span><span class="s1">${inputs.theme}</span></p>
+<p class="p5"><span class="s13">知識翻新原則：</span><span class="s1">${principlesText}</span></p>
+<p class="p5"><span class="s13">任務設計框架：</span><span class="s1">${inputs.structure ? inputs.structure : </span><span class="s13">'無額外結構要求'</span><span class="s1">}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p7"><span class="s1">請根據上述資訊，產生一段指令，用於要求另一個 AI 扮演具備提示詞生成與知識翻新理論專長的教育科技專家，並在該段文字中清楚說明角色設定、任務目的、探究主題、學習者對象、需落實的知識翻新原則，以及需包含的提問結構（核心問題、導入提問、發展提問、統整提問）。`</span><span class="s5">.trim();</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>console.log(</span><span class="s13">'📤 發送 API 請求...'</span><span class="s1">);</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s1">// console.log('System Instruction:', systemInstruction); // 註解掉以保持主控台清潔</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s1">// console.log('User Prompt:', userPrompt);</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s1">// 7. 呼叫 Gemini API</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s9">const</span><span class="s5"> apiUrl = </span><span class="s1">`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=</span><span class="s5">${</span><span class="s12">GEMINI_API_KEY</span><span class="s5">}</span><span class="s1">`</span><span class="s5">;</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                                </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s9">const</span><span class="s1"> payload = {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>contents: [{</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>parts: [{ text: userPrompt }]</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}],</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>systemInstruction: {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>parts: [{ text: systemInstruction }]</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>generationConfig: {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>temperature: </span><span class="s14">0.7</span><span class="s1">,<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>topK: </span><span class="s14">40</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>topP: </span><span class="s14">0.95</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>maxOutputTokens: </span><span class="s14">8192</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>};</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s9">const</span><span class="s1"> response = </span><span class="s9">await</span><span class="s1"> fetch(apiUrl, {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>method: </span><span class="s13">'POST'</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>headers: { </span><span class="s13">'Content-Type'</span><span class="s1">: </span><span class="s13">'application/json'</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>body: </span><span class="s12">JSON</span><span class="s1">.stringify(payload)</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>});</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s9">if</span><span class="s1"> (!response.ok) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s9">const</span><span class="s1"> errorBody = </span><span class="s9">await</span><span class="s1"> response.text();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s9">throw</span><span class="s1"> </span><span class="s9">new</span><span class="s1"> </span><span class="s12">Error</span><span class="s1">(</span><span class="s13">`API 請求失敗,狀態碼:</span><span class="s1">${response.status}</span><span class="s13">。回應:</span><span class="s1">${errorBody}</span><span class="s13">`</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s9">const</span><span class="s1"> result = </span><span class="s9">await</span><span class="s1"> response.json();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>console.log(</span><span class="s13">'📥 API 回應:'</span><span class="s1">, result);</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                                </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s11">// 8. 處理回應</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s9">if</span><span class="s1"> (result.candidates &amp;&amp; result.candidates[</span><span class="s14">0</span><span class="s1">].content) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s9">const</span><span class="s1"> generatedText = result.candidates[</span><span class="s14">0</span><span class="s1">].content.parts[</span><span class="s14">0</span><span class="s1">].text.trim();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>outputTextarea.value = generatedText;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>showSnackbar(</span><span class="s13">"✅ AI 優化完成!"</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>} </span><span class="s9">else</span><span class="s1"> </span><span class="s9">if</span><span class="s1"> (result.promptFeedback) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s9">const</span><span class="s1"> blockReason = result.promptFeedback.blockReason || </span><span class="s13">'未知'</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s9">const</span><span class="s1"> safetyRatings = result.promptFeedback.safetyRatings.map(r =&gt; </span><span class="s13">`</span><span class="s1">${r.category}</span><span class="s13">: </span><span class="s1">${r.probability}</span><span class="s13">`</span><span class="s1">).join(</span><span class="s13">', '</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s9">throw</span><span class="s1"> </span><span class="s9">new</span><span class="s1"> </span><span class="s12">Error</span><span class="s1">(</span><span class="s13">`內容被封鎖,原因:</span><span class="s1">${blockReason}</span><span class="s13">。安全等級:</span><span class="s1">${safetyRatings}</span><span class="s13">`</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>} </span><span class="s9">else</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s9">throw</span><span class="s1"> </span><span class="s9">new</span><span class="s1"> </span><span class="s12">Error</span><span class="s1">(</span><span class="s13">"API 回應中沒有有效的內容。"</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>} </span><span class="s9">catch</span><span class="s1"> (error) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>console.error(</span><span class="s13">'❌ AI 生成失敗:'</span><span class="s1">, error);</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span>outputTextarea.value = </span><span class="s1">`糟糕,AI 生成失敗了!\n\n錯誤訊息:</span><span class="s5">${error.message}</span><span class="s1">\n\n請檢查:\n1. 網路連線是否正常\n2. (若有)輸入內容是否包含敏感詞彙`</span><span class="s5">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>showSnackbar(</span><span class="s13">"❌ AI 生成失敗"</span><span class="s1">, </span><span class="s9">true</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>} </span><span class="s9">finally</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>setAILoading(</span><span class="s9">false</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// ===== 輔助函式 =====</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// 取得選中的 KB 原則</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">function</span><span class="s1"> getSelectedPrinciples() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">const</span><span class="s1"> selected = [];</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">for</span><span class="s1"> (</span><span class="s9">const</span><span class="s1"> option </span><span class="s9">of</span><span class="s1"> kbPrinciplesSelect.options) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s9">if</span><span class="s1"> (option.selected) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>selected.push(option.value);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">if</span><span class="s1"> (selected.length &gt; </span><span class="s14">1</span><span class="s1"> &amp;&amp; selected.includes(</span><span class="s13">"all"</span><span class="s1">)) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s9">return</span><span class="s1"> selected.filter(p =&gt; p !== </span><span class="s13">"all"</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">return</span><span class="s1"> selected;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// (這個函式在此版本中未被 generatePromptWithAI 使用,但保留給提交功能使用)</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">function</span><span class="s1"> buildPrinciplesDescription(principles) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">             </span></span><span class="s9">if</span><span class="s1"> (principles.length === </span><span class="s14">0</span><span class="s1"> || principles.includes(</span><span class="s13">"all"</span><span class="s1">)) {</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s9">return</span><span class="s5"> </span><span class="s1">`綜合應用 Scardamalia &amp; Bereiter 的 12 項知識建構原則`</span><span class="s5">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">return</span><span class="s1"> </span><span class="s13">`請特別專注於以下知識建構原則: </span><span class="s1">${principles.map(p =&gt; </span><span class="s12">KB_PRINCIPLES_MAP</span><span class="s1">[p]?.name || p).join(</span><span class="s13">'、'</span><span class="s1">)}</span><span class="s13">`</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">function</span><span class="s1"> setAILoading(isLoading) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">const</span><span class="s1"> btnText = aiGenerateBtn.querySelector(</span><span class="s13">'.btn-text'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">const</span><span class="s1"> loader = aiGenerateBtn.querySelector(</span><span class="s13">'.loader'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>aiGenerateBtn.disabled = isLoading;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>btnText.classList.toggle(</span><span class="s13">'hidden'</span><span class="s1">, isLoading);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>loader.classList.toggle(</span><span class="s13">'hidden'</span><span class="s1">, !isLoading);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// ===== 資料提交功能 =====</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">function</span><span class="s1"> openSubmitModal() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">if</span><span class="s1"> (!outputTextarea.value ||<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>outputTextarea.value.startsWith(</span><span class="s13">"AI 正在思考中"</span><span class="s1">) ||<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>outputTextarea.value.startsWith(</span><span class="s13">"糟糕,AI 生成失敗了!"</span><span class="s1">) ||</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>outputTextarea.value.includes(</span><span class="s13">"點擊「生成提示詞」按鈕後"</span><span class="s1">)) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>showSnackbar(</span><span class="s13">"請先產生有效的提示詞後再提交!"</span><span class="s1">, </span><span class="s9">true</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s9">return</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>nameModal.classList.remove(</span><span class="s13">'opacity-0'</span><span class="s1">, </span><span class="s13">'pointer-events-none'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>modalContent.classList.remove(</span><span class="s13">'scale-95'</span><span class="s1">, </span><span class="s13">'opacity-0'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">function</span><span class="s1"> closeSubmitModal() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>modalContent.classList.add(</span><span class="s13">'scale-95'</span><span class="s1">, </span><span class="s13">'opacity-0'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>nameModal.classList.add(</span><span class="s13">'opacity-0'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>nameModal.classList.add(</span><span class="s13">'pointer-events-none'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>nameInput.value = </span><span class="s13">''</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}, </span><span class="s14">300</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">function</span><span class="s1"> handleSubmission() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">const</span><span class="s1"> name = nameInput.value.trim();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">if</span><span class="s1"> (!name) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>alert(</span><span class="s13">"請輸入您的姓名或暱稱。"</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s9">return</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>setSubmitLoading(</span><span class="s9">true</span><span class="s1">);</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">const</span><span class="s1"> oldForm = document.getElementById(</span><span class="s13">'hiddenSubmitForm'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">if</span><span class="s1"> (oldForm) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>oldForm.remove();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">const</span><span class="s1"> form = document.createElement(</span><span class="s13">'form'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>form.id = </span><span class="s13">'hiddenSubmitForm'</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>form.method = </span><span class="s13">'POST'</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>form.action = </span><span class="s12">SCRIPT_URL</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>form.target = </span><span class="s13">'submitFrame'</span><span class="s1">;<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>form.style.display = </span><span class="s13">'none'</span><span class="s1">;</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">const</span><span class="s1"> data = {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>name: name,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>persona: personaInput.value.trim(),</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>act: actInput.value.trim(),</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recipient: recipientInput.value.trim(),</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>theme: themeInput.value.trim(),</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>structure: structureInput.value.trim(),</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>principle: getSelectedPrinciples().map(key =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s9">if</span><span class="s1"> (key === </span><span class="s13">'all'</span><span class="s1">) </span><span class="s9">return</span><span class="s1"> </span><span class="s13">'綜合所有原則'</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s9">return</span><span class="s1"> </span><span class="s12">KB_PRINCIPLES_MAP</span><span class="s1">[key] ? </span><span class="s12">KB_PRINCIPLES_MAP</span><span class="s1">[key].name : key;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}).join(</span><span class="s13">', '</span><span class="s1">),</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>ai_output: outputTextarea.value</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>console.log(</span><span class="s13">'📤 準備提交的資料:'</span><span class="s1">, data);</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">for</span><span class="s1"> (</span><span class="s9">const</span><span class="s1"> key </span><span class="s9">in</span><span class="s1"> data) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s9">const</span><span class="s1"> input = document.createElement(</span><span class="s13">'input'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>input.type = </span><span class="s13">'hidden'</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>input.name = key;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>input.value = data[key];</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>form.appendChild(input);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>document.body.appendChild(form);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>form.submit();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>console.log(</span><span class="s13">'🚀 表單已送出!'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">function</span><span class="s1"> handleFrameLoad() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>console.log(</span><span class="s13">'🔄 IFrame 已載入 (提交完成)'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">if</span><span class="s1"> (!submitLoader.classList.contains(</span><span class="s13">'hidden'</span><span class="s1">)) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>setSubmitLoading(</span><span class="s9">false</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>closeSubmitModal();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>showSnackbar(</span><span class="s13">"✅ 提交成功,感謝您的回饋!"</span><span class="s1">);</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                                </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s9">const</span><span class="s1"> form = document.getElementById(</span><span class="s13">'hiddenSubmitForm'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s9">if</span><span class="s1"> (form) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>form.remove();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">function</span><span class="s1"> setSubmitLoading(isLoading) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>confirmSubmitBtn.disabled = isLoading;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>confirmBtnText.classList.toggle(</span><span class="s13">'hidden'</span><span class="s1">, isLoading);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>submitLoader.classList.toggle(</span><span class="s13">'hidden'</span><span class="s1">, !isLoading);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// ===== 工具函式 =====</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">function</span><span class="s1"> copyToClipboard() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">if</span><span class="s1"> (!outputTextarea.value ||<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>outputTextarea.value.startsWith(</span><span class="s13">"AI 正在思考中"</span><span class="s1">) ||</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>outputTextarea.value.includes(</span><span class="s13">"點擊「生成提示詞」按鈕後"</span><span class="s1">)) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>showCustomAlert(</span><span class="s13">"沒有有效的內容可以複製!"</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s9">return</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">const</span><span class="s1"> tempTextArea = document.createElement(</span><span class="s13">'textarea'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>tempTextArea.value = outputTextarea.value;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>tempTextArea.style.position = </span><span class="s13">'absolute'</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>tempTextArea.style.left = </span><span class="s13">'-9999px'</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>document.body.appendChild(tempTextArea);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>tempTextArea.select();</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">try</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>document.execCommand(</span><span class="s13">'copy'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>showSnackbar(</span><span class="s13">"✅ 已成功複製到剪貼簿!"</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>} </span><span class="s9">catch</span><span class="s1"> (err) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>console.error(</span><span class="s13">'複製失敗:'</span><span class="s1">, err);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>showCustomAlert(</span><span class="s13">'複製失敗,請手動複製。'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>document.body.removeChild(tempTextArea);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">function</span><span class="s1"> clearAll() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>[personaInput, actInput, recipientInput, themeInput, structureInput, outputTextarea].forEach(el =&gt; el.value = </span><span class="s13">''</span><span class="s1">);</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">for</span><span class="s1"> (</span><span class="s9">const</span><span class="s1"> option </span><span class="s9">of</span><span class="s1"> kbPrinciplesSelect.options) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>option.selected = </span><span class="s9">false</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>kbPrinciplesSelect.options[</span><span class="s14">0</span><span class="s1">].selected = </span><span class="s9">true</span><span class="s1">;</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>showSnackbar(</span><span class="s13">"已清除所有欄位"</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">function</span><span class="s1"> showSnackbar(message, isError = </span><span class="s9">false</span><span class="s1">) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>snackbar.textContent = message;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>snackbar.classList.toggle(</span><span class="s13">'bg-red-600'</span><span class="s1">, isError);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>snackbar.classList.toggle(</span><span class="s13">'bg-[#5D544F]'</span><span class="s1">, !isError); </span><span class="s11">// Mocha Dark for snackbar</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>snackbar.classList.add(</span><span class="s13">'show'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; { snackbar.classList.remove(</span><span class="s13">'show'</span><span class="s1">); }, </span><span class="s14">3000</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s9">function</span><span class="s1"> showCustomAlert(message, isError = </span><span class="s9">true</span><span class="s1">, targetElement = outputLabel) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">const</span><span class="s1"> originalText = targetElement.innerText;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">const</span><span class="s1"> originalColor = targetElement.style.color;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>targetElement.innerText = message;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">if</span><span class="s1"> (isError) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>targetElement.style.color = </span><span class="s13">'#DB4437'</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>targetElement.innerText = originalText;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>targetElement.style.color = originalColor;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}, </span><span class="s14">3000</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p9"><span class="s10"></span><br></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// ===== 事件監聽器 =====</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>document.addEventListener(</span><span class="s13">'DOMContentLoaded'</span><span class="s1">, () =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>aiGenerateBtn.addEventListener(</span><span class="s13">'click'</span><span class="s1">, generatePromptWithAI);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>copyBtn.addEventListener(</span><span class="s13">'click'</span><span class="s1">, copyToClipboard);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>clearBtn.addEventListener(</span><span class="s13">'click'</span><span class="s1">, clearAll);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>submitBtn.addEventListener(</span><span class="s13">'click'</span><span class="s1">, openSubmitModal);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>cancelSubmitBtn.addEventListener(</span><span class="s13">'click'</span><span class="s1">, closeSubmitModal);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>confirmSubmitBtn.addEventListener(</span><span class="s13">'click'</span><span class="s1">, handleSubmission);</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>nameModal.addEventListener(</span><span class="s13">'click'</span><span class="s1">, (e) =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s9">if</span><span class="s1"> (e.target === nameModal) closeSubmitModal();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>submitFrame.addEventListener(</span><span class="s13">'load'</span><span class="s1">, handleFrameLoad);</span></p>
+<p class="p9"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>console.log(</span><span class="s13">'🌐 PARTS+KB 提示詞產生器已載入'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>console.log(</span><span class="s13">'🔗 Apps Script URL:'</span><span class="s1">, </span><span class="s12">SCRIPT_URL</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>});</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">script</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s3">&lt;/</span><span class="s1">body</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s3">&lt;/</span><span class="s1">html</span><span class="s3">&gt;</span></p>
+</body>
+</html>
